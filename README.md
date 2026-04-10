@@ -1,4 +1,4 @@
-# 👋 Hi, I'm TonFak
+# 👋 Hi, I'm Artem
 
 🎓 Data Science & Machine Learning 
 📊 Passionate about data analysis, anomaly detection, and real-world ML applications
