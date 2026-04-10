@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm TonFak
 
-<!--
-**TonFak/TonFak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science & Machine Learning 
+📊 Passionate about data analysis, anomaly detection, and real-world ML applications
+🚀 Interested in building practical solutions using data
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔹 **Anomaly Detection Comparison**
+Isolation Forest vs One-Class SVM vs Autoencoder
+→ сравнение моделей, визуализация результатов, анализ качества
+
+🔹 **Dataset Analysis**
+→ EDA, визуализация, построение моделей классификации
+
+🔹 **Numerical Methods for Differential Equations**
+→ реализация методов Эйлера, Рунге-Кутты и Адамса
+
+## 🛠 Tech Stack
+
+**Languages:**
+
+* Python
+* SQL
+* JavaScript (basic)
+
+**Data & ML:**
+
+* Pandas, NumPy
+* Scikit-learn
+* Matplotlib, Seaborn
+* Jupyter Notebook
+
+**Other:**
+
+* Git & GitHub
+* Data visualization
+* Basic statistics
+
+⭐ *Open to internships and junior positions in Data Science / ML*
